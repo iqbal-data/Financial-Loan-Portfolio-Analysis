@@ -2,8 +2,8 @@
 
 > How much did the bank lend, how much came back, and which loans go bad? A two-page Excel dashboard with KPIs, month-over-month trends and good vs bad loan analysis.
 
-![Loan Summary Dashboard](images/loan_summary_dashboard.png)
-![Loan Overview Dashboard](images/loan_overview_dashboard.png)
+![Loan Summary Dashboard](https://user67151.na.imgto.link/public/20261204/c6bbba4979e4521d7bb30c5e-bank-report-summary.avif)
+![Loan Overview Dashboard](https://user67151.na.imgto.link/public/20261204/1fa49a76b6f32b50eb1c09dc-bank-report-overview.avif)
 
 ---
 
