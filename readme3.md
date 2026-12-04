@@ -1,115 +1,87 @@
-# Financial Loan Data Analysis
+# Financial Loan Portfolio Analysis
 
 ## Introduction
 
-This project analyzes loan data to understand loan performance, borrower risk, and key factors affecting loan status.
+Understanding loan performance is critical for any lending institution. In this project, I analyzed over 38,000 loan applications to evaluate portfolio health, identify risk patterns, and measure month-over-month performance.
 
-The goal is to identify patterns in loan approvals, defaults, and repayments so that a lender can make better lending and risk-management decisions.
+### Questions to Analyze
 
-## Business Questions
+1. **What is the overall performance of the loan portfolio?**
+2. **How do Good Loans compare to Bad Loans in terms of volume and amount?**
+3. **What is the Month-to-Date vs Previous Month-to-Date performance?**
+4. **Which factors (term, purpose, employment length, home ownership) show higher risk?**
 
-1. What is the total loan amount and number of loans?
-2. What is the loan approval and default rate?
-3. Which loan purposes have the highest default risk?
-4. How do income, credit score, loan amount, and interest rate affect loan outcomes?
-5. Which customer or loan segments need closer risk monitoring?
+### Excel Skills Used
 
-## Excel Skills Used
+- **📊 Pivot Tables**
+- **📈 Pivot Charts & Dashboards**
+- **🧮 Calculated Measures (MoM, MTD, PMTD)**
+- **🔍 Data Analysis & KPI Tracking**
+- **💪 Conditional Formatting**
 
-- 📊 Pivot Tables
-- 📈 Pivot Charts
-- 🧮 Excel Formulas
-- 🔍 Data Cleaning
-- 📉 Conditional Formatting
-- 📊 Interactive Dashboard
-- 📈 KPI Development
+### Dataset
 
-## Dataset Overview
+The dataset contains 38,576 loan records with key fields including:
+- Loan Amount, Interest Rate, DTI
+- Loan Status (Fully Paid, Charged Off, Current)
+- Term, Purpose, Employment Length
+- Home Ownership, State, and Verification Status
 
-The dataset includes loan and borrower information such as:
+## 1️⃣ Overall Portfolio Performance
 
-- 🆔 Loan ID
-- 👤 Borrower details
-- 💰 Loan amount
-- 📈 Interest rate
-- 📅 Loan term
-- 💳 Credit score
-- 💼 Income
-- 🏠 Home ownership status
-- 🎯 Loan purpose
-- 📊 Loan status
-- ⚠️ Default status
+### 📊 Skill: Pivot Tables + KPIs
 
-## Dashboard
+Key Metrics:
+- Total Loan Applications: **38,576**
+- Total Funded Amount: **$435.76 Million**
+- Total Amount Received: **$473.07 Million**
+- Average Interest Rate: **12.05%**
+- Average DTI: **13.33%**
 
-![Financial Loan Dashboard](images/loan-dashboard.png)
+### 💡 Insights
+The portfolio has collected more than the funded amount, indicating overall healthy recovery. Average interest rate and DTI are within reasonable ranges.
 
-The dashboard shows key loan KPIs, loan-status distribution, loan amounts, default trends, and performance across major borrower segments.
+## 2️⃣ Good Loan vs Bad Loan Analysis
 
-## 1️⃣ Loan Portfolio Overview
+### 📊 Skill: Pivot Tables + Percentage Calculations
 
-### 📊 KPIs
+### 💡 Insights
+- **Good Loans**: 86.18% of applications (33,243)
+- **Bad Loans**: 13.82% of applications (5,333)
+- Bad loans account for a disproportionately higher share of risk despite being smaller in volume.
 
-- Total loan applications: `[insert number]`
-- Total funded amount: `[insert amount]`
-- Total amount received: `[insert amount]`
-- Average interest rate: `[insert %]`
-- Default rate: `[insert %]`
+### 🤔 So What
+Focusing on reducing the Bad Loan percentage (even by 1–2%) can significantly improve overall portfolio profitability.
 
-### 💡 Insight
+## 3️⃣ Month-over-Month Performance (MTD vs PMTD)
 
-`[Example: The portfolio contains 38,000 loans, with a total funded amount of $X million.]`
+### 🧮 Skill: Calculated Fields
 
-### 🤔 So What?
+I calculated:
+- Month-to-Date (MTD) metrics
+- Previous Month-to-Date (PMTD)
+- Month-over-Month growth rates
 
-These KPIs give management a quick view of loan volume, recovery, interest income, and overall portfolio health.
+### 💡 Insights
+Loan applications and funded amounts showed positive growth from November to December.
 
-## 2️⃣ Loan Status Analysis
+### 🤔 So What
+Tracking MTD vs PMTD helps the business react quickly to changes in application volume or risk levels.
 
-### 📈 Pivot Table
+## 4️⃣ Risk Analysis by Key Dimensions
 
-I created PivotTables to analyze loan status by:
+### 📊 Skill: Multi-dimensional Pivot Tables
 
-- Loan purpose
-- Loan term
-- Home ownership
-- Credit-score range
-- Income range
-- Interest-rate range
+Analyzed by:
+- Loan Term (36 vs 60 months)
+- Purpose
+- Employment Length
+- Home Ownership
+- State
 
-### 💡 Insight
-
-`[Example: Loans used for debt consolidation had the highest default rate.]`
-
-`[Example: Borrowers with lower credit scores had a higher chance of default.]`
-
-### 🤔 So What?
-
-The lender should apply stronger screening, pricing, or monitoring rules for high-risk loan segments.
-
-## 3️⃣ Borrower Risk Analysis
-
-### 📊 Analysis
-
-I analyzed the relationship between loan outcomes and:
-
-- Credit score
-- Annual income
-- Loan amount
-- Interest rate
-- Loan term
-- Home ownership
-
-### 💡 Insight
-
-`[Example: Borrowers with credit scores below 600 had a significantly higher default rate.]`
-
-### 🤔 So What?
-
-Credit score, income stability, and loan affordability should be important factors in lending decisions.
+### 💡 Insights
+Certain purposes (e.g., small business) and longer terms tend to show higher risk profiles.
 
 ## Conclusion
 
-This project used Excel to analyze a financial loan dataset and build a KPI-driven dashboard.
-
-The analysis identified high-risk loan segments, key drivers of loan defaults, and opportunities for the lender to improve credit-risk management and portfolio performance.
+This project provides a clear view of loan portfolio health, risk distribution, and monthly performance trends. By continuously monitoring Good vs Bad loan ratios and key risk segments, lenders can make better underwriting and collection decisions.
