@@ -120,6 +120,21 @@ To answer it, the project works through these supporting questions:
 | Average interest rate | 11.76% | 13.88% |
 | Average DTI | 13.22% | 14.00% |
 
+### 📊 Portfolio Growth & Time-Series KPIs
+
+#### 1. Month-to-Date (MTD) Measures — December
+Captures current-month lending activity through Year
+<img src="https://user67151.na.imgto.link/public/20261205/bbd174dc06adec31fe013e75-mtd.avif" alt="MTD Measures" width="300">
+
+#### 2. Previous Month-to-Date (PMTD) Measures — November
+Serves as the prior-month baseline From Jan To Dec
+<img src="https://user67151.na.imgto.link/public/20261205/6476e893fb83530a331b4c90-ptmd.avif" alt="PMTD Measures" width="300">
+
+#### 3. Month-over-Month (MoM) Growth Measures
+Measures the percentage change between November (PMTD) and December (MTD)
+* **Formula Used:** `MoM % = (MTD - PMTD) / PMTD`
+<img src="https://user67151.na.imgto.link/public/20261205/26e999bef912e77279c70a46-mom.avif" alt="MoM Measures" width="300">
+
 ---
 
 ## 🔍 Analysis
