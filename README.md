@@ -298,8 +298,8 @@ By focusing on the segments that carry the most risk (60-month terms, Grades E t
 
 ### Repository structure
 ```
-├── Financial_Loan_Analysis.xlsx   # Dataset, pivot tables, and dashboards
 ├── images/                        # Dashboard screenshots
+├── Financial_Loan_Analysis.xlsx   # Dataset, pivot tables, and dashboards
 └── README.md                      # Project documentation
 ```
 
