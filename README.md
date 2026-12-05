@@ -26,9 +26,8 @@ This project analyzes a full year (January to December 2021) of loan application
 
 | Item | Details |
 |---|---|
-| **File** | [`Financial_Loan_Analysis.xlsx`](./Financial_Loan_Analysis.xlsx) |
-| **Location** | Included in this repository (root folder) |
-| **Source** | _[Add the original source here, e.g. Kaggle / course / company, if applicable]_ |
+| **File** | [`Financial_Loan_Analysis.xlsx`](Financial_Loan_Analysis.xlsx) |
+| **Location** | Included in this repository |
 
 The workbook contains four sheets:
 
@@ -36,8 +35,8 @@ The workbook contains four sheets:
 |---|---|
 | `Raw_financial_loan` | The raw loan-level data (38,576 rows × 25 columns), stored as an Excel Table |
 | `KPIs` | All pivot tables and chart sources that feed the dashboards |
-| `Summary` | Dashboard page 1: headline KPIs, MTD/MoM trends, and good vs. bad loan comparison |
-| `Overview` | Dashboard page 2: loan applications by month, state, term, employment length, purpose, and home ownership |
+| `Summary` | Dashboard 1: headline KPIs, MTD/MoM trends, and good vs. bad loan comparison |
+| `Overview` | Dashboard 2: loan applications by month, state, term, employment length, purpose, and home ownership |
 
 ---
 
