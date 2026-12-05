@@ -61,7 +61,6 @@ To answer it, the project works through these supporting questions:
 **Skills demonstrated:**
 
 - **Pivot Tables and Pivot Charts** for aggregating 38K+ records
-- **Excel Tables** with structured references for dynamic, clean source data
 - **Calculated columns** using `IF` / `OR` logic to classify loans as Good or Bad
 - **`GETPIVOTDATA`** formulas to calculate Month-to-Date (MTD), Previous MTD (PMTD), and Month-over-Month (MoM) change
 - **Slicers** (Grade and Purpose) that filter both dashboard pages at once
