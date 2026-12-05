@@ -129,7 +129,6 @@ To answer it, the project works through these supporting questions:
 4. **Measured growth.** Used `GETPIVOTDATA` to compute MTD, PMTD, and MoM change for every KPI.
 5. **Segmented the portfolio.** Built pivot tables by loan status, month, state, term, employment length, purpose, and home ownership.
 6. **Visualized and connected.** Turned the pivots into charts and assembled two dashboard pages with Grade and Purpose slicers for interactive filtering.
-7. **Went deeper on risk.** Calculated the charged-off rate within each segment (grade, term, purpose, state, verification status) to see where risk is concentrated.
 
 **Dashboard pages**
 
