@@ -108,7 +108,7 @@ To answer it, the project works through these supporting questions:
 
 ### Good Loan vs. Bad Loan KPIs
 <p align="center">
-  <img src="https://user67151.na.imgto.link/public/20261205/8ba8a6812ea7f40c67859cb2-screenshot-2026-12-05-183902.avif" alt="Bank Loan KPI Summary" width="850">
+  <img src="https://user67151.na.imgto.link/public/20261205/8ba8a6812ea7f40c67859cb2-screenshot-2026-12-05-183902.avif" alt="Bank Loan KPI Summary" width="500">
 </p>
 
 | Metric | ✅ Good Loan | ❌ Bad Loan |
