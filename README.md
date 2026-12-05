@@ -265,8 +265,6 @@ Measures the percentage change between November (PMTD) and December (MTD) to eva
 5. **Diversify beyond debt consolidation and the top 5 states.** Grow lower-risk purposes (credit card, wedding, major purchase, car) and under-penetrated states to reduce concentration risk.
 6. **Apply state-specific risk policies.** Florida's charge-off rate (17.3%) is much higher than Texas (11.3%) or Pennsylvania (11.4%). Tailor approval criteria by state.
 7. **Review the income verification process.** Verified loans show a *higher* charged-off rate (15.7%) than not-verified loans (12.2%). This is likely because verified loans are larger (about $16.0K vs. $8.5K on average) and priced higher, so verification should be reviewed alongside loan size and grade.
-8. **Prepare for continued growth.** With Q4 volume surging, make sure underwriting, servicing, and collections capacity scale with demand.
-9. **Improve data quality.** Track final outcomes for `Current` loans, and fix inconsistent date fields so repayment-timing and delinquency analysis becomes possible.
 
 ---
 
@@ -286,11 +284,7 @@ By focusing on the segments that carry the most risk (60-month terms, Grades E t
 
 ### Steps
 1. **Download the project**
-   - Click the green **Code** button on this repository, then choose **Download ZIP**, and unzip it, **or**
-   - Clone it with Git:
-     ```bash
-     git clone https://github.com/<your-username>/<your-repo-name>.git
-     ```
+   - Click the green **Code** button on this repository, then choose **Download ZIP**, and unzip it
 2. **Open** `Financial_Loan_Analysis.xlsx` in Excel. If prompted, click **Enable Editing**.
 3. **Explore the dashboards**
    - Start on the **Summary** sheet for headline KPIs and the Good vs. Bad loan comparison.
@@ -313,12 +307,12 @@ By focusing on the segments that carry the most risk (60-month terms, Grades E t
 
 ## 👋 About Me
 
-Hi, I'm **[Your Name]**, an aspiring **Data Analyst** passionate about turning raw data into clear, decision-ready insights.
+Hi, I'm **Iqbal Danish**, an aspiring **Data Analyst** passionate about turning raw data into clear, decision-ready insights.
 
-- 🎓 **Background:** _[Your degree / certification / current role]_
-- 🛠️ **Skills:** Excel, _[SQL, Python, Power BI, Tableau, etc.]_
-- 💼 **Interests:** _[Finance analytics, business intelligence, dashboarding, etc.]_
-- 🎯 **Currently:** _[Looking for a Data Analyst role / learning X / building Y]_
+- 🎓 **Background:** Currently pursuing a Bachelor of Business Administration (BBA)
+- 🛠️ **Skills:** Excel, Statistics, Power BI, Python, SQL, and Interactive Dashboard Creation
+- 💼 **Interests:** Financial & Credit Risk Analytics, Business Intelligence, Data Storytelling, and Retail/E-commerce Operations
+- 🎯 **Currently:** Looking for a **Data Analyst** role.
 
 **Let's connect**
 
