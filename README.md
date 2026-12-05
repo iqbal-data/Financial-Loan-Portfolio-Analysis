@@ -184,6 +184,20 @@ To answer it, the project works through these supporting questions:
 
 ### 7. Portfolio Mix (Overview Dashboard)
 
+<table>
+  <tr>
+    <td align="center"><b>Employer Span</b><br><img src="https://user67151.na.imgto.link/public/20261205/7454ced29742ca4ce53699eb-employer.avif" width="420"></td>
+    <td align="center"><b>Home Ownership Status</b><br><img src="![home.avif](https://user67151.na.imgto.link/public/20261205/88d950c54b0d129df9a183eb-home.avif)" width="420"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Loan Purpose</b><br><img src="https://user67151.na.imgto.link/public/20261205/ebc4f4fde099e99c838f7486-purpose.avif" width="420"></td>
+    <td align="center"><b>Loans by State</b><br><img src="https://user67151.na.imgto.link/public/20261205/dbd8840cc753d32bcb330a72-state.avif" width="420"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>Loan Term Breakdown</b><br><img src="https://user67151.na.imgto.link/public/20261205/d694cb18a8a2671d4e452de6-term.avif" width="420"></td>
+  </tr>
+</table>
+
 | Dimension | What the data shows |
 |---|---|
 | **By Term** | **36-month loans make up 73.2%** (28,237) and 60-month loans 26.8% (10,339) |
