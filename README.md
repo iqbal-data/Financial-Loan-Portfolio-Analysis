@@ -107,8 +107,8 @@ To answer it, the project works through these supporting questions:
 *MTD = Month-to-Date (December). MoM = December compared with November (PMTD). Interest rate and DTI changes are relative changes, not percentage-point changes.*
 
 ### Good Loan vs. Bad Loan KPIs
-<p align="center">
-  <img src="https://user67151.na.imgto.link/public/20261205/8ba8a6812ea7f40c67859cb2-screenshot-2026-12-05-183902.avif" alt="Bank Loan KPI Summary" width="500">
+<p align="left">
+  <img src="https://user67151.na.imgto.link/public/20261205/8ba8a6812ea7f40c67859cb2-screenshot-2026-12-05-183902.avif" alt="Bank Loan KPI Summary" width="450">
 </p>
 
 | Metric | ✅ Good Loan | ❌ Bad Loan |
