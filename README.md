@@ -122,18 +122,27 @@ To answer it, the project works through these supporting questions:
 
 ### 📊 Portfolio Growth & Time-Series KPIs
 
-#### 1. Month-to-Date (MTD) Measures — December
-Captures current-month lending activity through Year
-<img src="https://user67151.na.imgto.link/public/20261205/bbd174dc06adec31fe013e75-mtd.avif" alt="MTD Measures" width="300">
+#### 1. Month-to-Date (MTD) Measures 
+Captures current-month lending activity through the end of the year (December), tracking applications, funded capital, collections, interest rates, and DTI.
 
-#### 2. Previous Month-to-Date (PMTD) Measures — November
-Serves as the prior-month baseline From Jan To Dec
-<img src="https://user67151.na.imgto.link/public/20261205/6476e893fb83530a331b4c90-ptmd.avif" alt="PMTD Measures" width="300">
+<p align="left">
+  <img src="https://user67151.na.imgto.link/public/20261205/bbd174dc06adec31fe013e75-mtd.avif" alt="MTD Measures" width="750">
+</p>
+
+#### 2. Previous Month-to-Date (PMTD) Measures 
+Serves as the prior-month baseline (November) across the full Jan–Dec reporting cycle for direct month-over-month benchmarking.
+
+<p align="left">
+  <img src="https://user67151.na.imgto.link/public/20261205/6476e893fb83530a331b4c90-ptmd.avif" alt="PMTD Measures" width="750">
+</p>
 
 #### 3. Month-over-Month (MoM) Growth Measures
-Measures the percentage change between November (PMTD) and December (MTD)
+Measures the percentage change between November (PMTD) and December (MTD) to evaluate portfolio momentum.
 * **Formula Used:** `MoM % = (MTD - PMTD) / PMTD`
-<img src="https://user67151.na.imgto.link/public/20261205/26e999bef912e77279c70a46-mom.avif" alt="MoM Measures" width="300">
+
+<p align="left">
+  <img src="https://user67151.na.imgto.link/public/20261205/26e999bef912e77279c70a46-mom.avif" alt="MoM Measures" width="750">
+</p>
 
 ---
 
