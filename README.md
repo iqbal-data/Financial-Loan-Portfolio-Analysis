@@ -187,7 +187,7 @@ To answer it, the project works through these supporting questions:
 <table>
   <tr>
     <td align="center"><b>Employer Span</b><br><img src="https://user67151.na.imgto.link/public/20261205/7454ced29742ca4ce53699eb-employer.avif" width="420"></td>
-    <td align="center"><b>Home Ownership Status</b><br><img src="![home.avif](https://user67151.na.imgto.link/public/20261205/88d950c54b0d129df9a183eb-home.avif)" width="420"></td>
+    <td align="center"><b>Home Ownership Status</b><br><img src="https://user67151.na.imgto.link/public/20261205/88d950c54b0d129df9a183eb-home.avif" width="420"></td>
   </tr>
   <tr>
     <td align="center"><b>Loan Purpose</b><br><img src="https://user67151.na.imgto.link/public/20261205/ebc4f4fde099e99c838f7486-purpose.avif" width="420"></td>
