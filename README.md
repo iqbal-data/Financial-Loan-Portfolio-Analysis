@@ -6,8 +6,8 @@
 
 > An interactive Excel dashboard that turns 38,576 loan records into a clear view of lending performance, borrower behavior, and credit risk.
 <p align="center">
-  <img src="https://user67151.na.imgto.link/public/20261205/b099b1bd2bdd049b13c4e5e2-bank-report-overview.avif" width="400">
-  <img src="https://user67151.na.imgto.link/public/20261205/70f0a1be42ccb4afe1a73fad-bank-report-summary.avif" width="400">
+  <img src="https://user67151.na.imgto.link/public/20261205/39db8a8679c2419775740d07-bank-report-overview.avif" width="400">
+  <img src="https://user67151.na.imgto.link/public/20261205/3d9373f55236aeb4c111eb6e-bank-report-summary.avif" width="400">
 </p>
 
 ---
