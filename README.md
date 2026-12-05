@@ -5,10 +5,10 @@
 ![Records](https://img.shields.io/badge/Records-38%2C576%20loans-informational)
 
 > An interactive Excel dashboard that turns 38,576 loan records into a clear view of lending performance, borrower behavior, and credit risk.
-
-<!-- Add your dashboard screenshots here once saved to /images -->
-<!-- ![Summary Dashboard](images/summary-dashboard.png) -->
-<!-- ![Overview Dashboard](images/overview-dashboard.png) -->
+<p align="center">
+  <img src="https://user67151.na.imgto.link/public/20261205/b099b1bd2bdd049b13c4e5e2-bank-report-overview.avif" width="400">
+  <img src="https://user67151.na.imgto.link/public/20261205/70f0a1be42ccb4afe1a73fad-bank-report-summary.avif" width="400">
+</p>
 
 ---
 
