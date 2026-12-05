@@ -140,7 +140,9 @@ To answer it, the project works through these supporting questions:
 ---
 
 ## 💡 Every KPI Depth Explained and Insights
-
+<p align="center">
+  <img src="https://user67151.na.imgto.link/public/20261205/cbdb492d0feaae4aacb49306-screenshot-2026-12-05-183045.avif" alt="Bank Loan KPI Summary" width="850">
+</p>
 ### 1. Total Loan Applications: 38,576
 **What it means:** The number of loans issued in 2021, a direct measure of business volume.
 - December alone brought in **4,314 applications**, up **6.9%** from November's 4,035.
